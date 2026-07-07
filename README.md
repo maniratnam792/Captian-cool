@@ -1,4 +1,3 @@
 # Captian-cool
-Using salesforce commands 
-
-prepareing a new line in readme file
+Ms Dhoni is the coolest capitan
+modifying with git commands locally and pushing it to remote
